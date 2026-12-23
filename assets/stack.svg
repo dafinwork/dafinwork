@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 66" width="900" height="66">
+<rect width="900" height="66" rx="8" fill="#1b0916"/>
+<g fill="none" stroke="#bc2455"><path d="M0 6Q180 54 450 9T900 6M0 60Q270 26 450 57T900 60" opacity=".48"/></g>
+<g fill="#ffe6eb" font-family="monospace" font-size="19" text-anchor="middle">
+<text x="105" y="40">TypeScript</text><text x="304" y="40">JavaScript</text><text x="470" y="40">Vue</text><text x="600" y="40">PHP</text><text x="773" y="40">Rust</text></g>
+<path id="star" fill="#ff5487" d="M204 21q0 12 10 12-10 0-10 12 0-12-10-12 10 0 10-12"/>
+<use href="#star" x="202"/><use href="#star" x="330"/><use href="#star" x="470"/>
+</svg>
