@@ -2,5 +2,5 @@
 
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/archive-mobile.gif">
-  <img src="./assets/archive.gif" width="100%" alt="Featured project — Leads Supply Bot (JavaScript). CH System (C#), Adjuster System (PHP), App New Inventory (PHP). Toolkit — TypeScript, JavaScript, Vue, PHP, Rust and C#." />
+  <img src="./assets/archive.gif" width="100%" alt="Featured project — Leads Supply Bot (Node.js). CH System (C#), Adjuster System (PHP), App New Inventory (PHP). Toolkit — TypeScript, JavaScript, Vue, PHP, Rust and C#." />
 </picture>
