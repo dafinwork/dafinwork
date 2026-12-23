@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs>
+<radialGradient id="sky"><stop stop-color="#43112f"/><stop offset="1" stop-color="#100811"/></radialGradient>
+<path id="s" d="M0 -12 Q1 -1 9 0 Q1 1 0 12 Q-1 1 -9 0 Q-1 -1 0 -12" fill="#ffd8de"/>
+<style>
+.spark{animation:pulse 4s ease-in-out infinite alternate}
+.flow{stroke-dasharray:45 1255;animation:run 9s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1300}}
+@keyframes pulse{from{opacity:.18}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.flow,.spark{animation:none}}
+</style>
+</defs>
+<rect width="1000" height="260" fill="url(#sky)" rx="10"/>
+<g stroke="#9d1847" fill="none">
+<path d="M-20 35Q180 325 505 211T1030 42M-20 212Q250 -50 548 56T1020 142" opacity=".55"/>
+<path id="a" d="M-10 74C300 405 700 130 1010 213"/>
+<path id="b" d="M-10 168C250 -145 811 256 1010 24"/>
+<g stroke="#ff749f" stroke-width="2" class="flow"><use href="#a"/><use href="#b"/></g>
+</g>
+<g class="spark"><use href="#s" x="110" y="65"/><use href="#s" x="753" y="162"/><use href="#s" x="424" y="211"/></g>
+<g class="spark" style="animation-delay:-4s"><use href="#s" x="266" y="107"/><use href="#s" x="866" y="60"/><use href="#s" x="595" y="42"/></g>
+<text x="500" y="158" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="88" fill="#fff1eb">dafinwork</text>
+</svg>

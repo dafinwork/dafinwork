@@ -1,4 +1,4 @@
-<img src="./assets/kafka.png" width="100%" alt="dafinwork · Stellaron Hunter — Kafka from Honkai: Star Rail" />
+<img src="./assets/threads.svg" width="100%" alt="dafinwork" />
 
 <p align="center"><em>Hi, I’m Dafin. I build web apps and automate the little things that need checking every day.</em></p>
 
